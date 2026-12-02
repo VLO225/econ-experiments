@@ -1,4 +1,4 @@
-# Econ Experiments
+# Open Econ Lab
 
 Small economics experiments, scored in public: https://vlo225.github.io/econ-experiments/
 
